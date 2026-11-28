@@ -740,7 +740,7 @@
                 "open_issues": 36,
                 "owner": "tjoskar",
                 "repo": "ng-lazyload-image",
-                "stars": 750,
+                "stars": 751,
                 "topics": [
                   "angular",
                   "lazy-loading"
@@ -764,7 +764,7 @@
                 "open_issues": 36,
                 "owner": "tjoskar",
                 "repo": "ng-lazyload-image",
-                "stars": 750,
+                "stars": 751,
                 "topics": [
                   "angular",
                   "lazy-loading"
@@ -961,7 +961,7 @@
                 "open_issues": 60,
                 "owner": "valor-software",
                 "repo": "ng2-charts",
-                "stars": 2396,
+                "stars": 2397,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:57:26.215Z"
@@ -1350,7 +1350,7 @@
                 "open_issues": 165,
                 "owner": "angular",
                 "repo": "angularfire",
-                "stars": 7794,
+                "stars": 7793,
                 "topics": [
                   "angular",
                   "angularfire",
@@ -2541,7 +2541,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T14:27:12.248Z",
+    "last_updated": "2026-11-28T13:42:41.339Z",
     "original_repository_info": {
       "archived": false,
       "description": "Should help you to get awesome components and plugins for Ionic2",
