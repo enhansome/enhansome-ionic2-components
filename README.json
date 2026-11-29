@@ -356,7 +356,7 @@
                     "open_issues": 329,
                     "owner": "text-mask",
                     "repo": "text-mask",
-                    "stars": 8196,
+                    "stars": 8197,
                     "topics": [
                       "angular",
                       "ember",
@@ -2541,7 +2541,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:42:41.339Z",
+    "last_updated": "2026-11-29T13:50:12.621Z",
     "original_repository_info": {
       "archived": false,
       "description": "Should help you to get awesome components and plugins for Ionic2",
