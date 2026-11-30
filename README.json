@@ -17,11 +17,11 @@
                 "id": 44045057,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-23T14:28:24Z",
-                "open_issues": 27,
+                "last_commit": "2026-11-30T06:11:19Z",
+                "open_issues": 30,
                 "owner": "ngx-translate",
                 "repo": "core",
-                "stars": 4662,
+                "stars": 4661,
                 "topics": [
                   "angular",
                   "i18n",
@@ -356,7 +356,7 @@
                     "open_issues": 329,
                     "owner": "text-mask",
                     "repo": "text-mask",
-                    "stars": 8197,
+                    "stars": 8196,
                     "topics": [
                       "angular",
                       "ember",
@@ -1350,7 +1350,7 @@
                 "open_issues": 165,
                 "owner": "angular",
                 "repo": "angularfire",
-                "stars": 7793,
+                "stars": 7792,
                 "topics": [
                   "angular",
                   "angularfire",
@@ -2541,7 +2541,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T13:50:12.621Z",
+    "last_updated": "2026-11-30T16:15:39.264Z",
     "original_repository_info": {
       "archived": false,
       "description": "Should help you to get awesome components and plugins for Ionic2",
